@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Netflix Movie App
 
 A Netflix-style movie web application built with React and OMDb API.
@@ -20,3 +21,7 @@ npm run dev
 - React Router
 - Axios
 - OMDb API
+=======
+# Netflix
+This Netflix Clone is a responsive movie browsing web app powered by the OMDb API. It allows users to search and explore movies with real-time data, including posters, ratings, and details. Built with modern web technologies, it showcases API integration, dynamic rendering, and clean UI design.
+>>>>>>> 9ecedaaeb8e8641e18e8e19882f966ff8cdf0089
